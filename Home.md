@@ -40,7 +40,7 @@ The BLL objects contains the logic to populate the results for an application,  
 
 Contains specific objects needed for calculation (DTO), and utility methods to complete the blocks processing.
 
-### Reporting
+### Reporting : CastReporting.Reporting
 The reporting layer is essentially composed in 2 parts :
 * The blocks processing
 * The office builder
