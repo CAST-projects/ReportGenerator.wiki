@@ -11,6 +11,12 @@ The deliverable is a signed setup.exe file that install the CAST ReportGenerator
 To start the project inside Visual Studio, right click on the project CastReporting.UI.WPF.V2 (in the solution explorer) and click on ‘Set as startup project’. You can now start the application.
 
 ## Code Presentation
+
+### Presentation (UI)
+* CastReporting.UI.WPF.V2 : The user interface 
+It uses XAML to define the screens, and the View-ViewModel philosophy.
+* CastReporting.Console : used to call the Report Generator by command line
+
 ### Data Access
 **Domain** [CastReporting.Domain] : contains the objects needed by the application
 DataObject : objects regarding the assessment (result, quality rule,….) and portfolio models (application, module, snapshot,…)
@@ -67,10 +73,18 @@ The ‘Block’ Annotation correspond to the name of the block, as defined in th
 
 Templates are located in the folder : CastReporting.Reporting\TemplatesFiles
 
+Templates are word or powerpoint files.
 
-### Presentation (UI)
-* CastReporting.UI.WPF.V2 : The user interface 
-It uses XAML to define the screens, and the View-ViewModel philosophy.
-* CastReporting.Console : used to call the Report Generator by command line
+2 templates contains all possible blocks, also called components, and explain how to change parameters :
+* 1- Powerpoint-components-library.pptx
+* 2- Word-components-library.docx
+
+The other templates are some example of report that can be done for the customer. The parameters of the blocks should be verify to match to what you want.
 
 ### Setup
+
+The setup is done using the tool « Innosetup 5 », this technology is easy to read and understand.
+
+The definition of the setup is done in the file setup.iss in the folder Setup.
+
+The setup install the application and the template files.
