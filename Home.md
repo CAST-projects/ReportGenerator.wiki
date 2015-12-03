@@ -7,7 +7,7 @@ The deliverable is a signed setup.exe file that install the CAST ReportGenerator
 
 To start the project inside Visual Studio, right click on the project CastReporting.UI.WPF.V2 (in the solution explorer) and click on ‘Set as startup project’. You can now start the application.
 
-## Code Presentation
+## Code Structure
 
 ### Presentation (UI)
 **CastReporting.UI.WPF.V2** : The user interface 
