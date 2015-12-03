@@ -16,15 +16,28 @@ To start the project inside Visual Studio, right click on the project CastReport
 DataObject : objects regarding the assessment (result, quality rule,….) and portfolio models (application, module, snapshot,…)
 WSObjects : objects regarding the application (connection, generated file path,…) 
 
-**Mediation** [CastReporting.Mediation and CastReporting.Mediation.Interfaces] : communication with the Rest API 
+**Mediation** [CastReporting.Mediation and CastReporting.Mediation.Interfaces] : The layer calling the WebClient utilities to send request to the rest api.
 
 **Repository** [CastReporting.Repositories and CastReporting.Repositories.Interfaces] : the link between the Rest API and the model
+The CastProxy is called by the CastRepository that contains the different url formats to send to the rest api, depending on the data to get.
+The CastRepository is used by the Business Logic Layer to populate the domain objects.
 
 ### Business Logic 
 the process of datas that are needed to fill up the reports
 
+**CastReporting.BLL**
+
+The BLL objects contains the logic to populate the results for an application,  a snapshot (and a previous one).The BLL logic is called by the console or the UI application to get at the beginning of the report generation.
+
+**CastReporting.BLL.Computing** 
+
+Contains specific objects needed for calculation (DTO), and utility methods to complete the blocks processing.
+
 ### Reporting
-* Block processing
+The reporting layer is essentially composed in 2 parts :
+The blocks processing
+The office builder
+
 * Office Builder
 
 ### Templates
