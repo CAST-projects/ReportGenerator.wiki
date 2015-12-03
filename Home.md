@@ -35,12 +35,38 @@ Contains specific objects needed for calculation (DTO), and utility methods to c
 
 ### Reporting
 The reporting layer is essentially composed in 2 parts :
-The blocks processing
-The office builder
+* The blocks processing
+* The office builder
 
-* Office Builder
+**Office Builder**
+
+This part is in charge to transform the data given by the block into the right place in the office document. It can be a Word or a PowerPoint document. This part is « black box » as it has been developped long time ago, and nobody change anything in it, as we don’t find bug in it. It is based on OpenXML technology.
+
+**Block processing**
+
+The mechanism get the blocks in the template file. For each block, it process the data needed to populate it. Block can be a string, a table, or a graph. Each block should construct a data table, that will be given to the builder, with its block type.
+
+Each block is defined by parameters :
+* Type : text, table or graph
+* Name of the block
+* Optional parameters depending on the block
+
+Each block correspond to a class into the block folder.
+
+There are separated between Text, Graph and Table. 
+
+The block is independent from the format of the template (doc or ppt file) 
+
+Each block has a method content that return a string for a text block, or a data table for table and graph blocks, which will be called by the document builder
+
+**Simple example : text block ‘Application Name’**
+
+The ‘Block’ Annotation correspond to the name of the block, as defined in the component of the template file.
 
 ### Templates
+
+Templates are located in the folder : CastReporting.Reporting\TemplatesFiles
+
 
 ### Presentation (UI)
 * CastReporting.UI.WPF.V2 : The user interface 
