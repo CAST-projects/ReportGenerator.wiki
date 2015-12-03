@@ -10,9 +10,13 @@ To start the project inside Visual Studio, right click on the project CastReport
 ## Code Presentation
 
 ### Presentation (UI)
-* CastReporting.UI.WPF.V2 : The user interface 
+**CastReporting.UI.WPF.V2** : The user interface 
+
 It uses XAML to define the screens, and the View-ViewModel philosophy.
-* CastReporting.Console : used to call the Report Generator by command line
+
+**CastReporting.Console** 
+
+used to call the Report Generator by command line
 
 ### Data Access
 **Domain** [CastReporting.Domain] : contains the objects needed by the application
