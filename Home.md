@@ -1,6 +1,6 @@
 # Welcome to the CAST ReportGenerator wiki!
 
-ReportGenerator is a C# application developped with Visual Studio 2012.
+ReportGenerator is a C# application developped with Visual Studio 2013.
 It connects to the CAST REST API from CAIP (CAST Application Intelligence Platform - http://www.castsoftware.com/), and generate word or powerpoint reports based on templates.
 
 The deliverable is a signed setup.exe file that install the CAST ReportGenerator on your machine.
